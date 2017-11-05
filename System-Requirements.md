@@ -5,7 +5,7 @@
 1. System should be able to respond with test cases including all possible pairs.
 1. System should support more than one parameters.
 1. System should be able to document all generated test scripts.
-1. System should be able to save all generated test scripts in friendly format such as .csv, .txt.
+1. User should be able to save all generated test scripts in friendly format such as .csv, .txt.
 1. System should have easy to use UI web application
 
 ### Non-Functional Requirements
