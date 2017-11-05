@@ -1,0 +1,1 @@
+![UML Diagram of System](https://github.com/SelinGungor/pairwise-testing/blob/master/design/UML_pairwise_test.png)
