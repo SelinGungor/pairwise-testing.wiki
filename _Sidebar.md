@@ -4,6 +4,3 @@ Planning
 
 Design
 - [[UML Diagram]]
-
-Implementation
-- [[]]
