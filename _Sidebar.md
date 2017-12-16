@@ -4,3 +4,7 @@ Planning
 
 Design
 - [[UML Diagram]]
+
+Solutions
+- [[Simulated Annealing]]
+- [[Linear Programming]]
